@@ -8,3 +8,7 @@
 - Doc sach ky thuat
 - Choi cau long
 - Nghe nhac
+
+## Lien he
+- Email: datb2405026@student.ctu.edu.vn
+- GitHub: datb2405026-max
