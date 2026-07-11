@@ -5,3 +5,6 @@ _Vai tro trong nhom: Truong nhom
 
 ## So thich
 _Xem phim, nghe nhac
+
+## Lien he
+_Email: hanb2405028@student.ctu.edu.vn
